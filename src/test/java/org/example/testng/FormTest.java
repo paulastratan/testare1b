@@ -22,12 +22,12 @@ public class FormTest {
 
     public static WebDriver driver;
     public static String Url = "https://demoqa.com/";
-    public static String FirstName = "Adrian";
-    public static String LastName = "Tocarciuc";
-    public static String Email = "adrian@gmail.com";
-    public static String Gender = "Male";
+    public static String FirstName = "Paula";
+    public static String LastName = "Stratan";
+    public static String Email = "paulastratan1@gmail.com";
+    public static String Gender = "Female";
     public static String NUMBER = "0123456789";
-    public static String DATE = "23 Apr 2001";
+    public static String DATE = "21 Oct 2006";
     public static String SUBJECT = "Maths";
     public static String HOBBY = "Sports";
     public static String STATE = "Rajasthan";
